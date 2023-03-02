@@ -29,6 +29,13 @@ We have to create a auction table.
 ***
 
 ### Bid
-* auction_id, integer, related to Auction
+* auction_id, related to Auction
 * amount, integer
+* user_id, related to User
+
+***
+
+### Comment
+* auction_id, integer, related to Auction
+* comment, text
 * user_id, related to User
