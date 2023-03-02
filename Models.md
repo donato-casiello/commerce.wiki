@@ -18,7 +18,7 @@ Let's try to create a simple model for auction to see what happen...
 
 So, users tables already exists and we don't need to create that. 
 We have to create a auction table. 
-### Auction:
+### Auction
 * pk is add by default by django;
 * title, charfield
 * description, charfield (or text field)
