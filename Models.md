@@ -26,3 +26,9 @@ We have to create a auction table.
 * active, boolean, the auction is active or not
 * (pub_date), datetime, the date the auction was created
 
+***
+
+### Bid
+* auction_id, integer, related to Auction
+* amount, integer
+* user_id, related to User
