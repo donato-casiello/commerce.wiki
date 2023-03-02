@@ -3,7 +3,7 @@ Application must like an eBay's auction site that's allow users to post auction'
 
 ***
 
-## Specification:
+## Specification
 > * **Models**: at least three models in addition to _User_:
 > > * auction listings
 > > * binds
